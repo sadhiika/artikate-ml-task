@@ -1,0 +1,101 @@
+text,label
+"I was charged twice for my March subscription. Can you refund the duplicate?",billing
+"My credit card on file expired last week and the renewal failed. How do I update it?",billing
+"What's the difference between the Pro plan and the Team plan in pricing?",billing
+"I cancelled my account in February but I just got billed again in March.",billing
+"Can I switch from monthly to annual billing partway through my current cycle?",billing
+"I never received an invoice for last month even though I was charged.",billing
+"The discount code SAVE20 isn't applying at checkout.",billing
+"Why am I seeing GST charged on my invoice now when I wasn't before?",billing
+"I want to downgrade from Enterprise to Pro but keep my seats. How does pro-rating work?",billing
+"You guys overcharged me by ₹500 this month and your support is just ignoring me.",billing
+"Can I get a receipt with my company's GSTIN added for the last 6 months of payments?",billing
+"My free trial converted to paid even though I cancelled before the deadline.",billing
+"What payment methods do you accept besides credit card?",billing
+"The amount on my invoice doesn't match what's shown in my dashboard usage.",billing
+"I'd like to add a second payment method as a backup in case the primary fails.",billing
+"Refund processed two weeks ago still hasn't shown up in my bank account.",billing
+"Why did my plan price go up this month? I didn't get any notice.",billing
+"How do I get an itemised breakdown of my usage charges for the quarter?",billing
+"My organisation needs to pay by wire transfer instead of card. Is that possible?",billing
+"I'm being charged in USD but I'm based in India. Can I switch to INR billing?",billing
+"The export to CSV button does nothing when I click it. I've tried Chrome and Firefox.",technical_issue
+"I'm getting a 500 error every time I try to load the dashboard.",technical_issue
+"Mobile app crashes on launch on Android 14, started this week.",technical_issue
+"My dark mode setting keeps reverting to light mode after every refresh.",technical_issue
+"The webhook integration with Slack stopped firing yesterday afternoon.",technical_issue
+"I uploaded a 50MB CSV and the import has been stuck on 'processing' for two hours.",technical_issue
+"Two-factor authentication codes from my authenticator app are being rejected.",technical_issue
+"Search results don't include items I created today even though I can see them in my inbox.",technical_issue
+"The sidebar disappears when I resize the window below 1200px wide.",technical_issue
+"I can't log in. Password reset emails aren't arriving and I've checked spam.",technical_issue
+"API endpoint /v1/users returns 401 even with a valid token I generated this morning.",technical_issue
+"Charts in the analytics view show duplicate data points for the last 7 days.",technical_issue
+"Drag and drop to reorder items works on desktop but not on iPad.",technical_issue
+"Notifications are 4-5 hours delayed compared to the activity timestamp.",technical_issue
+"Excel export produces a file with empty cells for all date columns.",technical_issue
+"The video call feature freezes after about 10 minutes every time.",technical_issue
+"OAuth login with Google throws 'invalid_grant' on the redirect.",technical_issue
+"I deleted a project by mistake and now the recovery option from settings is greyed out.",technical_issue
+"My profile picture won't upload — it just shows a spinning loader forever.",technical_issue
+"Page load times have doubled in the last week. Was something deployed recently?",technical_issue
+"It would be amazing if you could add a calendar view alongside the existing list view.",feature_request
+"Please consider adding SAML SSO support so we can use Okta for our team.",feature_request
+"Is there any plan to support exporting reports as PDF in addition to CSV?",feature_request
+"Could you add a dark mode toggle to the mobile app like you have on web?",feature_request
+"We'd love an API endpoint to bulk-update tags across multiple records at once.",feature_request
+"Any chance of a Zapier integration? It would save us a lot of manual work.",feature_request
+"It would help if comments supported @mentions to notify specific teammates.",feature_request
+"Adding keyboard shortcuts for the most common actions would be a huge productivity win.",feature_request
+"Would you ever support recurring tasks with custom intervals like 'every 3 weeks on Tuesday'?",feature_request
+"Can the search bar support boolean operators like AND, OR, NOT?",feature_request
+"Please add a way to schedule reports to be emailed on a recurring basis.",feature_request
+"I'd really like to be able to nest projects more than two levels deep.",feature_request
+"Would it be possible to integrate with Microsoft Teams as well as Slack?",feature_request
+"A bulk delete with confirmation would save me a lot of clicks.",feature_request
+"It would be useful to have role-based permissions for the read-only API tokens.",feature_request
+"Can you add Apple Pay and Google Pay as checkout options?",feature_request
+"Could analytics show year-over-year comparisons, not just month-over-month?",feature_request
+"Please consider adding a Hindi UI option for our team in India.",feature_request
+"I'd love to see a public roadmap so we know what's coming.",feature_request
+"Adding webhook retries with exponential backoff would help with our flaky downstream service.",feature_request
+"This is honestly the worst customer service I've experienced in years.",complaint
+"Your prices keep going up but the product hasn't improved at all. I'm very disappointed.",complaint
+"I've been a paying customer for three years and you treat us like we don't matter.",complaint
+"The recent UI redesign is awful. Everything takes more clicks than before.",complaint
+"Your support team takes 5 days to reply to anything. This is unacceptable.",complaint
+"I feel like your free tier is being deliberately crippled to force people to pay.",complaint
+"Honestly considering switching to a competitor. The product hasn't kept up.",complaint
+"It's frustrating that you keep adding features I don't need while ignoring basic bugs.",complaint
+"Your onboarding experience for new users is genuinely terrible.",complaint
+"I'm sick of how often you change pricing without giving customers proper notice.",complaint
+"The way you handled the recent outage on social media was deeply unprofessional.",complaint
+"Why do you punish loyal customers by giving better deals to new signups?",complaint
+"This whole product feels like it was designed by people who never actually use it.",complaint
+"Your CEO's recent statement was insensitive. I'm reconsidering my subscription.",complaint
+"I've raised this same issue four times now and nobody from your team has followed up.",complaint
+"The forced upgrade to v3 is a disaster. Bring back v2 as an option.",complaint
+"You used to be a great company. Lately it feels like you only care about enterprise customers.",complaint
+"Your app crashes every five minutes and it's making me lose work, this is unacceptable.",complaint
+"It is ridiculous that I have to pay extra for a feature that used to be included.",complaint
+"I'm furious. The data loss from yesterday's bug has cost my team a full day's work.",complaint
+"Where can I find your security whitepaper for our procurement review?",other
+"Do you have a partner programme for consultants?",other
+"I'm a journalist working on a story about productivity tools. Who can I speak with?",other
+"What's your data retention policy for deleted accounts?",other
+"Can you confirm whether you're SOC 2 Type II certified?",other
+"Are you hiring? I couldn't find a careers page on your website.",other
+"Can I get a copy of your DPA for our legal team to review?",other
+"Do you offer educational discounts for students or non-profits?",other
+"Where can I find documentation on the REST API rate limits?",other
+"Hi, I'd like to know if you have a referral programme.",other
+"Is there a way to see who in my organisation has admin access?",other
+"Can you tell me the mailing address of your headquarters?",other
+"What languages does your platform currently support?",other
+"How can I report a security vulnerability I found in your platform?",other
+"Could you point me to the documentation on setting up SSO?",other
+"Do you sponsor open-source projects or developer events?",other
+"I'm researching tools for my company. Can someone walk me through a demo?",other
+"What's the typical onboarding time for a new team of 50?",other
+"Can you confirm your service is available in the EU?",other
+"I noticed your status page shows green but I'm seeing degraded performance. Could you double-check?",other
