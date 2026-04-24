@@ -7,6 +7,8 @@ Submission for the Artikate Studio AI/ML/LLM Engineer technical assessment.
 
 ---
 
+**Live System Walkthrough for section 2 :** https://drive.google.com/file/d/139X_9_D83ibAsdT3Mqv5OBClazme2-6x/view?usp=sharing
+
 ## What's in this repo
 
 | Path | Section | Purpose |
